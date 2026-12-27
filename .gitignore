@@ -1,0 +1,23 @@
+# Variabili d'ambiente e chiavi API (FONDAMENTALE)
+.env
+.env.*
+
+# File temporanei e allegati caricati in Chainlit
+.files/
+.chainlit/
+
+# Cache e file compilati di Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambienti virtuali (nel caso ne creassi uno locale)
+.venv/
+venv/
+env/
+
+# Configurazioni locali di VS Code e Windows
+.vscode/
+Thumbs.db
+Desktop.ini
