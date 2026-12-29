@@ -1,6 +1,7 @@
 # Variabili d'ambiente e chiavi API
 .env
 .env.*
+config.py
 
 # File temporanei e allegati caricati in Chainlit
 .files/
@@ -16,6 +17,7 @@ __pycache__/
 .venv/
 venv/
 env/
+
 
 # Configurazioni locali di VS Code e Windows
 .vscode/
