@@ -1,0 +1,26 @@
+[project]
+name = "selfwork-hr-assistant"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "xDamy04",email = "damianofontana27@gmail.com"}
+]
+requires-python = ">=3.11.0,<3.14"
+dependencies = [
+    "chainlit (>=2.12.0,<3.0.0)",
+    "opentelemetry-sdk (<1.39.0)",
+    "python-dotenv (>=1.2.5,<2.0.0)",
+    "openai (>=3.76.1,<4.0.0)",
+    "ollama (>=0.6.5,<0.7.0)",
+    "chromadb (>=1.5.9,<2.0.0)",
+    "langchain-openai (>=1.8.11,<2.0.0)",
+    "scikit-learn (<1.10)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
