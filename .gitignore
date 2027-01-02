@@ -6,6 +6,7 @@ config.py
 # File temporanei e allegati caricati in Chainlit
 .files/
 .chainlit/
+chromadb/
 
 # Cache e file compilati di Python
 __pycache__/

@@ -15,4 +15,5 @@ Il progetto è organizzato in **cartelle incrementali**, dove ogni step introduc
 ├── hr_assistant avanzamento 2/
 ├── hr_assistant avanzamento 3/
 ├── hr_assistant avanzamento 4/   # RAG + ChromaDB persistente + sync da Chainlit
-└── hr_assistant avanzamento 5/   # Semantic Chunking
+├── hr_assistant avanzamento 5/   # Semantic Chunking
+└── hr_assistant avanzamento 6/   # Refactoring Semantic Chunking
